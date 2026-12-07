@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thermal-printer-emulator"
+version = "0.1.0"
+description = "Local virtual thermal printer and receipt inspector"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = ["defusedxml>=0.7,<1"]
+
+[project.optional-dependencies]
+pdf = ["pypdfium2>=4.30,<6", "Pillow>=11,<13"]
+
+[project.scripts]
+thermal-emu = "thermal_emu.__main__:main"
