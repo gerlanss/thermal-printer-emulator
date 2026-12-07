@@ -61,6 +61,12 @@ References: [Epson ESC/POS command guide](https://download4.epson.biz/sec_pubs/p
 
 MIT license. Independently implemented; no code or artwork from other printer emulators is included.
 
+## Support this project
+
+If the emulator saved you a roll of paper or an afternoon figuring out why a receipt came out as A4, [support its development on Ko-fi](https://ko-fi.com/otimitare). Contributions help test more formats and drivers. The emulator stays free to use.
+
 ## Português
 
 Emulador local para diagnosticar o que o PDV enviou. Veja se o cupom veio em 58 mm, 80 mm ou A4; no PDF, também veja páginas em branco e a sobra aproximada de papel. ESC/POS tem uma prévia parcial; em XPS, a versão atual mostra as dimensões, sem prévia visual. O arquivo original não muda e pode ser baixado. Não precisa de impressora de verdade.
+
+Se o emulador te poupou uma bobina ou uma tarde tentando descobrir por que o cupom saiu em A4, [apoie o projeto no Ko-fi](https://ko-fi.com/otimitare). O apoio ajuda a testar mais formatos e drivers. A ferramenta continua gratuita.
