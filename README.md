@@ -1,10 +1,41 @@
+<p align="center">
+  <img src="docs/icon.png" alt="Thermal Printer Emulator icon: a white thermal receipt printer printing a receipt" width="180">
+</p>
+
 # Thermal Printer Emulator
 
-Support the project on Ko-fi: https://ko-fi.com/otimitare
+> **ESC/POS emulator · receipt printer simulator · virtual thermal printer for POS testing** — test POS printing without a physical printer. Capture RAW TCP jobs, preview ESC/POS, PDF and XPS receipts at their real 58mm / 80mm size, and keep the original bytes.
+
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Local only](https://img.shields.io/badge/local-no%20hardware%20needed-brightgreen.svg)](#start-in-under-a-minute)
+
+**Support the project on Ko-fi: https://ko-fi.com/otimitare**
 
 A local virtual thermal printer for POS developers. Inspect what your app actually sent before wasting a roll. A project by Gerlan Silva / OtimiTare.
 
 A 58 mm receipt appearing as A4 (or with an extra blank page) is often a page-size or pagination issue upstream. This tool shows the page dimensions and preserves the job bytes so you can verify that instead of guessing.
+
+## Who is this for?
+
+- **POS developers** testing receipt printing without a physical thermal printer.
+- **QA and support** diagnosing what a POS app actually sent — before wasting a roll of paper.
+- Anyone debugging a receipt that came out as A4, blank, cut in the wrong place, or in the wrong width (58mm / 80mm).
+
+## What it does
+
+- Captures RAW TCP print jobs on `127.0.0.1:9100` and shows them in a local dashboard at <http://127.0.0.1:8787> — no hardware needed.
+- Previews ESC/POS (subset) with selectable code pages, raster images and cut markers; unhandled commands are reported, not silently interpreted.
+- Previews PDF receipts at their real page size, with blank pages and the approximate white tail below the last mark.
+- Detects XPS / OpenXPS FixedPage part sizes.
+- Keeps the untouched original and a JSON report with SHA-256. A preview never alters the original.
+
+## What it doesn't do
+
+- It is an emulator for diagnosis, not a complete implementation of any vendor model and not a fiscal receipt validator.
+- No IPP, USB, LPR, SNMP, bidirectional status queries, or vendor-specific protocols.
+- XPS in this version: dimensions only — no rendering, blank-page detection, or claim about document page order.
+- PDF and XPS inspection is limited to the first 12 page(s)/parts.
 
 | Format | What the preview shows |
 | --- | --- |
