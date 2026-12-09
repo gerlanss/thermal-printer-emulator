@@ -1,5 +1,7 @@
 # Thermal Printer Emulator
 
+Support the project on Ko-fi: https://ko-fi.com/otimitare
+
 A local virtual thermal printer for POS developers. Inspect what your app actually sent before wasting a roll. A project by Gerlan Silva / OtimiTare.
 
 A 58 mm receipt appearing as A4 (or with an extra blank page) is often a page-size or pagination issue upstream. This tool shows the page dimensions and preserves the job bytes so you can verify that instead of guessing.
